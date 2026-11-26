@@ -20,7 +20,7 @@ I built Bordis because combining Bender and Ordis into one isn't just about thei
 
 Look at all of the parts list and pricing in [`bom.csv`](./bom.csv).
 I used the ESP32 DevKit V1, 7.4V 2S LiPo battery and an LM2596 buck converter because ESP32 sounds catchy, and they all allow for me to have actual power for the motors, be able to move Bordis wirelessly (which would be annoying and get in the way), and be able to manage all of the voltage on a budget (since I didn't want to make it too expensive o-o). 
-OH RIGHT! I also made sure to include magnetic wrists on Bordis because it simply looks incredible to be able to have snappable hands in and out! It is also meant to represent the factors that go into his personality in and out (Bender one second, Ordis the other). For the magnetic wrists I noticed that they could easily just slide off, so I decided to incorporate compartments that are screwed together in order to hold the hand and the arm that will be spinning together so that it doesn't fly off into someone's mouth or face.
+OH RIGHT! I also made sure to include magnetic wrists on Bordis because it simply looks incredible to be able to have snappable hands in and out! It is also meant to represent the factors that go into his personality in and out (Bender one second, Ordis the other). For the magnetic wrists I noticed that they could easily just slide off, so I decided to incorporate compartments that are screwed together in order to hold the hand and the arm that will be spinning together so that it doesn't fly off into someone's mouth or face. ALSO: The wrists are modular and anyone can remix their own attachments using the wrist [`Hand Handles and Base.step`](./Hand%20Handles%20and%20Base.step) file!
 
 ## Wiring & Pinout
 
