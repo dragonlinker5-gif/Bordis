@@ -31,7 +31,7 @@ OH RIGHT! I also made sure to include magnetic wrists on Bordis because it simpl
 
 ## Mechanical Design & Assembly
 
-I also would be personally curious about the assembly at this point, so allow me to demonstrate the process. Ok, check out the [CAD & STL Files](./cad) (printed in PLA at 0.2mm layer height, 20% infill. We can't have our motors spinning for both torsos, So I decided to add a bunch of security blankets (3D printed filling) right in the thick of the motors so they have something to latch onto and not just be floating around unanchored to reality! The N35 neodymium magnets are actually connected right to the long arm Bordis has and the two hands that he comes with.
+I also would be personally curious about the assembly at this point, so allow me to demonstrate the process. Ok, check out the [CAD & STL Files](./All%20Parts%20Assembly.step) (printed in PLA at 0.2mm layer height, 20% infill. We can't have our motors spinning for both torsos, So I decided to add a bunch of security blankets (3D printed filling) right in the thick of the motors so they have something to latch onto and not just be floating around unanchored to reality! The N35 neodymium magnets are actually connected right to the long arm Bordis has and the two hands that he comes with.
 
 ## Software & Setup Guide
 
