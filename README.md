@@ -10,7 +10,7 @@ I built Bordis because combining Bender and Ordis into one isn't just about thei
 
 ## Key Features
 
-- **Dual Personalities**: He switches between Bender and Ordis modes (or runs a demo loop).
+- **Dual Awesome Personalities**: He switches between Bender and Ordis modes (or runs a demo loop).
 - **5.5" Green OLED Face**: This thing renders the 256x64 pixel face expressions that Bordis has (U8g2lib).
 - **4-DOF Articulation**: Independent left arm, right arm, head, and neck movements ( MG90s servos).
 - **Tracked Drivetrain**: Drive forward/turns using dual 6V N20 motors and a DRV8833 driver.
@@ -25,8 +25,20 @@ OH RIGHT! I also made sure to include magnetic wrists on Bordis because it simpl
 ## Wiring & Pinout
 
 <img width="1080" height="483" alt="image" src="https://github.com/user-attachments/assets/0e13f859-2f08-4a10-8b86-30a042d3dca0" /> 
+
 **As for this one, this is a photo showing how the ESP32, DRV8833, DFPlayer Mini, OLED, and 5V buck converter connect.**
-<img width="192" height="88" alt="image" src="https://github.com/user-attachments/assets/8fe8959b-4f73-4376-b2d5-7650e63aefe2" /> 
+
+Time to look at this fancy table I made with the power of markdowns:
+
+| Subsystem | Component / Function | ESP32 GPIO Pin |
+| :--- | :--- | :--- |
+| **Display (SPI)** | OLED `CS` / `DC` / `RES` | `GPIO 5` / `GPIO 2` / `GPIO 4` |
+| **Servos** | Left Arm / Right Arm | `GPIO 13` / `GPIO 12` |
+| **Servos** | Head / Neck | `GPIO 14` / `GPIO 27` |
+| **Drivetrain** | DRV8833 Motor A (`AIN1` / `AIN2`) | `GPIO 26` / `GPIO 25` |
+| **Drivetrain** | DRV8833 Motor B (`BIN1` / `BIN2`) | `GPIO 33` / `GPIO 32` |
+| **Audio (UART2)** | DFPlayer Mini (`RX` / `TX`) | `GPIO 16` / `GPIO 17` |
+
 **In short, these are just simple references mapping how I wired + coded the ESP32 GPIOs pins.**
 
 ## Mechanical Design & Assembly
@@ -35,7 +47,7 @@ I also would be personally curious about the assembly at this point, so allow me
 
 ## Software & Setup Guide
 
-**INSTALL ARDUINO LIBRARIES:** For the software side of things you need very specific Arduino libraries or else everything goes haywire: U8g2lib, ESP32Servo, and DFRobotDFPlayerMini. **PREPARE THE microSD CARD:** You can format the microSD card to FAT32, create a folder named `mp3` (or put ur files in the root directory), and name the Bender and Ordis audio clips `0001.mp3`, `0002.mp3`, etc., so the DFPlayer Mini reads them in order. **FLASH THE CODE:** You can open the .ino sketch by simply dowloading Arduino IDE into your device, dowloading Bordis.ino, and you will be ready to go for witnessing how the sketch looks like! For uploading the ESP32 Dev Module, you will need to actually connect it to your computer through a **micro-USB cable that is data-capable**, selecting **ESP32 Dev Module** (and the frickin right COM port), and clicking **UPLOAD** to flash the firmware onto the ESP32. This allows everything to be used by Bordis and the motors + OLED's!
+**INSTALL ARDUINO LIBRARIES:** For the software side of things you need very specific Arduino libraries or else everything goes haywire: U8g2lib, ESP32Servo, and DFRobotDFPlayerMini. **PREPARE THE microSD CARD:** You can format the microSD card to FAT32, create a folder named `mp3` (or put ur files in the root directory), and name the Bender and Ordis audio clips `0001.mp3`, `0002.mp3`, etc., so the DFPlayer Mini reads them in order. **FLASH THE CODE:** You can open the .ino sketch by simply downloading Arduino IDE into your device, downloading Bordis.ino, and you will be ready to go for witnessing how the sketch looks like! For uploading the ESP32 Dev Module, you will need to actually connect it to your computer through a **micro-USB cable that is data-capable**, selecting **ESP32 Dev Module** (and the frickin right COM port), and clicking **UPLOAD** to flash the firmware onto the ESP32. This allows everything to be used by Bordis and the motors + OLED's!
 
 ## Challenges, What I learned, and Future Plans
 
